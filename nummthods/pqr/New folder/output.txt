@@ -1,0 +1,15 @@
+Test case : 1
+answer is:23.375
+error is :2.84603e-017%
+
+
+Test case : 2
+answer is:9
+error is :0%
+
+
+Test case : 3
+answer is:24
+error is :0%
+
+
